@@ -6,7 +6,7 @@
   "is_public": true,
   "platform": "pc",
   "gamemode": "competitive",
-  "fetched_at": "2026-12-17T20:51:50.232558+00:00",
+  "fetched_at": "2026-12-17T23:59:32.579275+00:00",
   "refresh_retry_used": false,
   "blizzard_probe": {
     "name": "S4kamak1",
@@ -17,7 +17,7 @@
   "overfast_response_headers": {
     "summary": {
       "server": "nginx",
-      "date": "Thu, 17 Dec 2026 20:51:49 GMT",
+      "date": "Thu, 17 Dec 2026 23:59:31 GMT",
       "content-type": "application/json",
       "content-length": "1900",
       "connection": "close",
@@ -30,7 +30,7 @@
     },
     "stats": {
       "server": "nginx",
-      "date": "Thu, 17 Dec 2026 20:51:50 GMT",
+      "date": "Thu, 17 Dec 2026 23:59:32 GMT",
       "content-type": "application/json",
       "content-length": "8136",
       "connection": "close",
